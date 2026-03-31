@@ -1,0 +1,52 @@
+@charset "UTF-8";
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #121212;
+    color: #fff;
+    margin: 0;
+    padding: 0;
+}
+
+/* Sidebar */
+.sidebar {
+    min-width: 230px;
+    height: 100vh;
+    position: sticky;
+    top: 0;
+    display: flex;
+    flex-direction: column;
+    background-color: #1f1f1f;
+}
+
+.sidebar .nav-link {
+    margin: 8px 0;
+    padding: 10px 15px;
+    border-radius: 8px;
+    transition: background-color 0.2s ease;
+}
+
+.sidebar .nav-link:hover {
+    background-color: #333;
+}
+
+/* Top bar */
+.topbar {
+    height: 60px;
+}
+
+/* Cards */
+.dashboard-card {
+    border-radius: 10px;
+    background: linear-gradient(145deg, #1a1a1a, #2a2a2a);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.dashboard-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.4);
+}
+
+/* Table */
+.table-dark th, .table-dark td {
+    vertical-align: middle;
+}

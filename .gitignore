@@ -1,0 +1,56 @@
+# Eclipse
+.metadata/
+bin/
+tmp/
+*.tmp
+*.bak
+*.swp
+*~.nib
+local.properties
+.settings/
+.loadpath
+.recommenders/
+
+# Eclipse project files
+.project
+.classpath
+
+# Build folders
+target/
+build/
+out/
+
+# Java compiled files
+*.class
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Maven
+.mvn/wrapper/maven-wrapper.jar
+
+# Gradle
+.gradle/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Node (if your web project has frontend files)
+node_modules/
+dist/
+coverage/
+
+# IntelliJ / VS Code
+.idea/
+.vscode/
+
+# Application secrets or env files
+.env
+*.env
+
+# WAR / JAR / EAR
+*.war
+*.jar
+*.ear
